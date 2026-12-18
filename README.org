@@ -5,6 +5,6 @@ An implementation of the Common Lisp Interface Manager, version II.
 
 |---------+--------------------------------------------|
 | source  | git:https://codeberg.org/McCLIM/McCLIM.git |
-| commit  | 20b7d6e                                   |
+| commit  | fbd55cf                                   |
 | systems | mcclim clim-lisp                           |
 |---------+--------------------------------------------|
